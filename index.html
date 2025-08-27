@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Responsive Image Gallery • Lightbox + Filters</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="wrapper titlebar">
+      <div>
+        <h1>Image Gallery <span class="muted">• Lightbox, Filters & Smooth Transitions</span></h1>
+      </div>
+      <div class="filters" role="tablist" aria-label="Image categories">
+        <!-- Filter buttons will be populated by JS -->
+      </div>
+    </div>
+  </header>
+
+  <main class="wrapper">
+    <section class="gallery" aria-live="polite" aria-busy="false">
+      <!-- Cards injected here by JS for easier filtering/navigation state -->
+    </section>
+  </main>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" aria-label="Image viewer" role="dialog">
+    <div class="dialog" role="document">
+      <header>
+        <div class="bar">
+          <div class="meta">
+            <span class="idx" id="lbIndex">1/1</span>
+            <span class="title" id="lbTitle">—</span>
+          </div>
+          <button class="icon-btn close-btn" id="btnClose" aria-label="Close (Esc)">✕ Close</button>
+        </div>
+      </header>
+      <div class="viewer">
+        <img id="lbImage" alt="Preview" />
+      </div>
+      <div class="actions">
+        <div class="nav">
+          <button class="icon-btn" id="btnPrev" aria-label="Previous (←)">← Prev</button>
+          <button class="icon-btn" id="btnNext" aria-label="Next (→)">Next →</button>
+        </div>
+        <small class="muted" id="lbCaption"></small>
+      </div>
+    </div>
+  </div>
+
+  <script src="style.js"></script>
+</body>
+</html>
